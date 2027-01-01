@@ -5348,6 +5348,33 @@
         "commission": 0
       },
       "recordedAt": "2026-12-31T05:51:26.076Z"
+    },
+    {
+      "date": "2027-01-01",
+      "daysSinceStart": 198,
+      "totalArticles": 13,
+      "totalArticlesToday": 0,
+      "totalProducts": 20,
+      "affiliateLinks": 16,
+      "keywordsRemaining": 15,
+      "estimatedDailyPV": 104,
+      "estimatedClicks": 3,
+      "estimatedConversions": 0,
+      "estimatedRevenue": 0,
+      "estimatedCTR": 0.03,
+      "estimatedTotalRevenue": 0,
+      "googleAnalytics": {
+        "pageViews": 0,
+        "sessions": 0,
+        "clicks": 0
+      },
+      "amazonAssociates": {
+        "clicks": 0,
+        "orderedItems": 0,
+        "revenue": 0,
+        "commission": 0
+      },
+      "recordedAt": "2027-01-01T06:13:33.482Z"
     }
   ],
   "transactions": []
